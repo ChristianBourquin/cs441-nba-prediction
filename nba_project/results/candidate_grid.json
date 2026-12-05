@@ -1,0 +1,262 @@
+[
+  {
+    "family": "logistic",
+    "feature_set": "basic",
+    "params": {
+      "C": 0.01
+    },
+    "candidate_id": "logistic_basic_df3056fc"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "basic",
+    "params": {
+      "C": 0.1
+    },
+    "candidate_id": "logistic_basic_9c1f59b5"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "basic",
+    "params": {
+      "C": 1.0
+    },
+    "candidate_id": "logistic_basic_ca0ab6cf"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "basic",
+    "params": {
+      "C": 10.0
+    },
+    "candidate_id": "logistic_basic_c32e1c10"
+  },
+  {
+    "family": "tree",
+    "feature_set": "basic",
+    "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 10
+    },
+    "candidate_id": "tree_basic_7b890841"
+  },
+  {
+    "family": "tree",
+    "feature_set": "basic",
+    "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 30
+    },
+    "candidate_id": "tree_basic_9d3d7c80"
+  },
+  {
+    "family": "tree",
+    "feature_set": "basic",
+    "params": {
+      "max_depth": 6,
+      "min_samples_leaf": 10
+    },
+    "candidate_id": "tree_basic_5cb0213e"
+  },
+  {
+    "family": "tree",
+    "feature_set": "basic",
+    "params": {
+      "max_depth": 6,
+      "min_samples_leaf": 30
+    },
+    "candidate_id": "tree_basic_59d11ae2"
+  },
+  {
+    "family": "tree",
+    "feature_set": "basic",
+    "params": {
+      "max_depth": 10,
+      "min_samples_leaf": 10
+    },
+    "candidate_id": "tree_basic_94d079c8"
+  },
+  {
+    "family": "tree",
+    "feature_set": "basic",
+    "params": {
+      "max_depth": 10,
+      "min_samples_leaf": 30
+    },
+    "candidate_id": "tree_basic_d1cba26b"
+  },
+  {
+    "family": "forest",
+    "feature_set": "basic",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 6,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_basic_69964aa6"
+  },
+  {
+    "family": "forest",
+    "feature_set": "basic",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 6,
+      "min_samples_leaf": 15,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_basic_ee758c5b"
+  },
+  {
+    "family": "forest",
+    "feature_set": "basic",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_basic_1764a68d"
+  },
+  {
+    "family": "forest",
+    "feature_set": "basic",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 15,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_basic_797740b6"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "extended",
+    "params": {
+      "C": 0.01
+    },
+    "candidate_id": "logistic_extended_c4210f68"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "extended",
+    "params": {
+      "C": 0.1
+    },
+    "candidate_id": "logistic_extended_9b9231c3"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "extended",
+    "params": {
+      "C": 1.0
+    },
+    "candidate_id": "logistic_extended_c6e53109"
+  },
+  {
+    "family": "logistic",
+    "feature_set": "extended",
+    "params": {
+      "C": 10.0
+    },
+    "candidate_id": "logistic_extended_f30b7d52"
+  },
+  {
+    "family": "tree",
+    "feature_set": "extended",
+    "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 10
+    },
+    "candidate_id": "tree_extended_f5e5e754"
+  },
+  {
+    "family": "tree",
+    "feature_set": "extended",
+    "params": {
+      "max_depth": 3,
+      "min_samples_leaf": 30
+    },
+    "candidate_id": "tree_extended_9134601c"
+  },
+  {
+    "family": "tree",
+    "feature_set": "extended",
+    "params": {
+      "max_depth": 6,
+      "min_samples_leaf": 10
+    },
+    "candidate_id": "tree_extended_3f712c3c"
+  },
+  {
+    "family": "tree",
+    "feature_set": "extended",
+    "params": {
+      "max_depth": 6,
+      "min_samples_leaf": 30
+    },
+    "candidate_id": "tree_extended_b2eaf525"
+  },
+  {
+    "family": "tree",
+    "feature_set": "extended",
+    "params": {
+      "max_depth": 10,
+      "min_samples_leaf": 10
+    },
+    "candidate_id": "tree_extended_4b76805b"
+  },
+  {
+    "family": "tree",
+    "feature_set": "extended",
+    "params": {
+      "max_depth": 10,
+      "min_samples_leaf": 30
+    },
+    "candidate_id": "tree_extended_abca9bbd"
+  },
+  {
+    "family": "forest",
+    "feature_set": "extended",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 6,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_extended_0e88d1e1"
+  },
+  {
+    "family": "forest",
+    "feature_set": "extended",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 6,
+      "min_samples_leaf": 15,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_extended_54fc20ca"
+  },
+  {
+    "family": "forest",
+    "feature_set": "extended",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_extended_2894b70f"
+  },
+  {
+    "family": "forest",
+    "feature_set": "extended",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 15,
+      "max_features": "sqrt"
+    },
+    "candidate_id": "forest_extended_a5d11910"
+  }
+]

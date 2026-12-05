@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-05T02:30:00.251472+00:00",
+  "raw_sha256": "0b4aaaed0cade6466830ea69c8313f7d26e50bf42c11a3fe7c3c406311fcd1b9",
+  "config_sha256": "88bb790d235b0d6fab4c324e011e0ac714a07639471561dcbd194749aceab4f9",
+  "processed_sha256": {
+    "train": "0a1b334b55569d365cb3ac7d84ddf3a0945262630e0c4b914112b0d8795d2626",
+    "validation": "8a5b1cedb089ebb8664223e3cb986a6941805c86c385eee27c3fd32c7f4403f8",
+    "test": "d23816f32adb8f63c3d9509592a92850ed8d076579ccb5d875f072bfd0399585"
+  },
+  "feature_code_sha256": "43c1aeefe2366ee51772f44150f8177025fe4567a96f6242e6baf84fab41b8fe",
+  "raw_games": 4920,
+  "warmup_exclusions_by_season": {
+    "2021-22": 78,
+    "2022-23": 79,
+    "2023-24": 81,
+    "2024-25": 78
+  },
+  "game_id_overlap": 0,
+  "same_day_duplicate_team_games": 0,
+  "history_rule": "For each team, history_end is strictly earlier than prediction date.",
+  "splits": {
+    "train": {
+      "n": 2303,
+      "seasons": [
+        "2021-22",
+        "2022-23"
+      ],
+      "first_date": "2021-10-29",
+      "last_date": "2023-04-09"
+    },
+    "validation": {
+      "n": 1149,
+      "seasons": [
+        "2023-24"
+      ],
+      "first_date": "2023-11-03",
+      "last_date": "2024-04-14"
+    },
+    "test": {
+      "n": 1152,
+      "seasons": [
+        "2024-25"
+      ],
+      "first_date": "2024-11-01",
+      "last_date": "2025-04-13"
+    }
+  },
+  "feature_columns": {
+    "basic": [
+      "home_wins",
+      "home_points_avg",
+      "home_points_last5",
+      "away_wins",
+      "away_points_avg",
+      "away_points_last5"
+    ],
+    "extended": [
+      "home_wins",
+      "home_win_pct",
+      "home_points_avg",
+      "home_allowed_avg",
+      "home_margin_avg",
+      "home_points_last5",
+      "home_win_pct_last5",
+      "home_margin_last5",
+      "home_rest_days",
+      "home_elo",
+      "away_wins",
+      "away_win_pct",
+      "away_points_avg",
+      "away_allowed_avg",
+      "away_margin_avg",
+      "away_points_last5",
+      "away_win_pct_last5",
+      "away_margin_last5",
+      "away_rest_days",
+      "away_elo",
+      "diff_win_pct",
+      "diff_margin_avg",
+      "diff_win_pct_last5",
+      "diff_margin_last5",
+      "diff_rest_days",
+      "diff_elo"
+    ]
+  }
+}

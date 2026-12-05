@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "selection_sha256": "aea28dd04644949136ebd3fdc2fbee5ff03c4a468307ae2cef0abe4d7ce2de7e",
+  "completed_utc": "2026-12-05T02:30:12.613219+00:00",
+  "interpretation": "Approximate inference: games share teams and time dependence. McNemar assumes independent pairs; seven-day block CIs are a sensitivity analysis."
+}
