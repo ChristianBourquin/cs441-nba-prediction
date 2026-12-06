@@ -16,7 +16,7 @@ Before each NBA regular-season game, we predict whether the home team will win, 
 | Logistic regression (basic features) | 66.8% | 64.1–69.5% | 0.614 | 0.715 |
 | **Logistic regression (extended features) — selected on validation** | **66.5%** | 63.7–69.2% | **0.605** | **0.725** |
 
-The selected model beats always-home by 11.6 percentage points (exact McNemar p < 0.001). It is **not** significantly different from Elo (+1.0 pt, Holm-adjusted p = 0.82) or from logistic regression with basic features (−0.3 pt, Holm-adjusted p = 0.82). The full tables are in `results/`.
+The selected model beats always-home by 11.5 percentage points (exact McNemar p < 0.001). It is **not** significantly different from Elo (+1.0 pt, Holm-adjusted p = 0.82) or from logistic regression with basic features (−0.3 pt, Holm-adjusted p = 0.82). The full tables are in `results/`.
 
 ## Data
 
